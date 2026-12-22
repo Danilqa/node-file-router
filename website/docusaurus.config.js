@@ -32,6 +32,7 @@ const config = {
 
   plugins: [
     'docusaurus-plugin-sass',
+    './plugins/npm-downloads.js',
     [
       'docusaurus-plugin-llms',
       {
