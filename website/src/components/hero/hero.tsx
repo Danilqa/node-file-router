@@ -1,6 +1,7 @@
 import Link from '@docusaurus/Link';
 import React, { memo } from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import { DownloadsBadge } from '@site/src/components/downloads-badge/downloads-badge';
 
 export const Hero = memo(() => (
   <header className='hero'>
@@ -30,6 +31,7 @@ export const Hero = memo(() => (
             alt='1-st place on DevHunt | Product of the Week'
           />
         </a>
+        <DownloadsBadge/>
       </div>
     </div>
   </header>
